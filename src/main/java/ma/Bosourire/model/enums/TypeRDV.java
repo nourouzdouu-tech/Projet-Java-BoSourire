@@ -1,0 +1,10 @@
+package ma.Bosourire.model.enums;
+
+public enum TypeRDV {
+    PRIORITAIRE,
+    NORMAL,
+    VIP,
+    URGENT,
+    POUR_CONSEIL,
+    CONTROLE;
+}
